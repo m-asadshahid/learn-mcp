@@ -13,7 +13,7 @@ I'm using **OpenCode** for this bootcamp.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | | |
+| 1. Git and GitHub | Yes | Read the diff in GitHub Desktop (red and green lines): the first check was blank before, and now shows Passed = Yes. Committed and pushed to my fork. |
 | 2. The terminal | | |
 | 3. Reading TypeScript | | |
 | 4. HTTP, JSON and APIs | | |
