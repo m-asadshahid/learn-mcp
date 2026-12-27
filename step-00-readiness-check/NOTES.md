@@ -20,3 +20,9 @@ I'm using **OpenCode** for this bootcamp.
 | 5. SQL basics | No | Skipped for now |
 | 6. Keeping secrets safe | No | Skipped for now |
 | 7. Working with Claude in a Claude project | Yes | Using OpenCode |
+
+## Reflection
+
+- What I learned: I learned how to read a diff, commit and push my work in GitHub Desktop, and how environment variables work in PowerShell (`$env:STOCKROOM_ENV = "dev"` stores a value only in that session, and `echo` prints it back).
+- What was hard, and how I got past it: The environment variable command failed in Command Prompt with a filename syntax error; I learned I was in cmd instead of PowerShell and switched to PowerShell. TypeScript was new to me since I only know basic Python, so I paused the check to read the Agent Factory chapters before retaking it.
+- What I will learn next on my own: Read the chapters for the skipped checks (TypeScript, HTTP/JSON, SQL basics and keeping secrets safe), retake them, and then start Step 01 to build my first remote MCP server on Cloudflare.
